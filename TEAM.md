@@ -56,5 +56,5 @@ Một người đảm nhiệm cả hai phần:
   - `python3 fool.py` — chạy lại 9 attack lừa verifier + đo giá bản vá
   - `wc -l data/dataset.jsonl data/rejected.jsonl` — số giữ / số loại
   - `python3 fetch_data.py --max 500` — tái lập bộ dữ liệu gốc từ OpenAlex
-- Mã commit: *(điền sau khi commit và push)*
+- Mã commit: `95f6c10`
 - Phần chưa chạy: không có — cả 4 file đều đã chạy thật và số liệu đã ghi trong README. Giới hạn còn lại là về thiết kế (T1–T3 chưa bị thử thách vì bộ lọc dữ liệu đã ép sẵn, nhãn gold phụ thuộc phân loại tự động của OpenAlex) — liệt kê ở README mục Giới hạn.
