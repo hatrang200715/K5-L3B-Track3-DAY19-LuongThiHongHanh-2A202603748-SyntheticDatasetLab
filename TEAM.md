@@ -8,7 +8,7 @@ Hai phần: **environment** (task + verifier) và **dataset** (sinh → chấm �
 
 - Tên nhóm: `LuongThiHongHanh`
 - Lớp: `L3B`
-- Nơi nộp: https://github.com/hatrang200715/K5-L3A-Track3-DAY19-LuongThiHongHanh-2A202603748-SyntheticDatasetLab
+- Nơi nộp: https://github.com/hatrang200715/K5-L3B-Track3-DAY19-LuongThiHongHanh-2A202603748-SyntheticDatasetLab
 - Task nhóm chọn: Sàng lọc include/exclude cho tổng quan hệ thống "LLM hỗ trợ dạy học" — model đọc tiêu đề + abstract từ OpenAlex, quyết định nhận/bài loại; verifier chấm đúng/sai bằng code
 
 ## Thành viên
